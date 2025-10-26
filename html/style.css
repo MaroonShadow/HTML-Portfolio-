@@ -1,0 +1,75 @@
+
+	body{margin:0;}
+	.header{
+		text-align:center;
+		padding:63px;
+		background: #550000;
+	}
+	.links{
+		text-align:center;
+		padding: 0px;
+		background: #440000;
+		margin: 0px;
+		width: 50%;
+	}
+	.info{
+		text-align:center;
+		padding:20px;
+		background: #121212;
+		color:ghostwhite;
+		font-size: 20px;
+	}
+
+			body{margin:0;}
+.header2{text-align: center;
+padding: 5px;
+background: #550000;
+}
+	a:link, a:visited {
+ 	 background-color: #440000;
+ 	 color: white;
+ 	 padding: 14px 50px;
+  	text-align: center;
+  	text-decoration: none;
+  	display: inline-block;
+}
+
+	a:hover, a:active {
+ 	 background-color: #440000;
+}	
+	.emailbutton:link, .emailbutton:visited {
+ 	 background-color: #a40000;
+ 	 color: white;
+ 	 padding: 14px 50px;
+  	text-align: center;
+  	text-decoration: none;
+  	display: inline-block;
+}
+
+	.emailbutton:hover, .emailbutton:active {
+ 	 background-color: #c00000;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #440000;
+}
+
+li {
+	float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #a40000;
+}
